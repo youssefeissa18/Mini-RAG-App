@@ -7,11 +7,11 @@ aiofiles==25.1.0
 langchain==1.2.12
 PyMuPDF==1.27.2
 motor==3.7.1
-pydantic_mongo==3.1.0
+pydantic-mongo==3.1.0
 openai==2.46.0
 cohere==7.0.8
 qdrant-client==1.18.0
 SQLAlchemy==2.0.51
 asyncpg==0.30.0
 alembic==1.20.1
-psycopg2-binary==3.3.11
+psycopg2-binary==2.9.13

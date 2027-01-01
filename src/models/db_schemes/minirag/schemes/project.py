@@ -12,6 +12,7 @@ class Project(SQLAlchemyBase):
     created_at = Column(DateTime(timezone=True), server_default=func.now(), nullable=False)
     updated_at = Column(DateTime(timezone=True), onupdate=func.now(), nullable=False)
 
-
+    new_dummy_table = Column(Integer, nullable=False)
     def __repr__(self):
         return f"<Project(project_id='{self.project_id}')>"
+    

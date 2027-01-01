@@ -13,11 +13,11 @@ sudo apt install libpq-dev gcc python3-dev
 
 1) Create a new environment using the following command:
 ```bash
-$ conda create -n mini-rag python=3.10
+$ conda create -n mini-rag-app python=3.10
 ```
 2) Activate the environment:
 ```bash
-$ conda activate mini-rag
+$ conda activate mini-rag-app
 ```
 
 ### (Optional) Setup you command line interface for better readability
